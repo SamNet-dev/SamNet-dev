@@ -12,15 +12,36 @@ I run a Telegram channel with **13K+ subscribers** and an active group with **2K
 
 ## 🚀 Featured Platform: PacketSpan
 
-[![PacketSpan - Free CCNA Labs](https://img.shields.io/badge/PacketSpan-Free_CCNA_Labs-14B8A6?style=for-the-badge)](https://packetspan.com) [![Free Networking Tools](https://img.shields.io/badge/Tools-Subnet_%26_CLI_Cheat_Sheet-0EA5E9?style=for-the-badge)](https://packetspan.com/tools) [![YouTube @PacketSpan](https://img.shields.io/badge/YouTube-@PacketSpan-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@PacketSpan)
+<table>
+  <tr>
+    <td width="92" align="center" valign="middle">
+      <a href="https://packetspan.com">
+        <img src="https://packetspan.com/brand/packetspan-icon-192.png" width="76" alt="PacketSpan Logo" />
+      </a>
+    </td>
+    <td valign="middle">
+      <h3><a href="https://packetspan.com">PacketSpan</a> — Free Browser Cisco CLI Simulator &amp; Academy</h3>
+      <p>Zero installs · Works on Mac, Chromebook &amp; work laptops · <strong>CCNA 200-301 Free Forever</strong> + Network+ N10-009</p>
+      <p>
+        <a href="https://packetspan.com"><img src="https://img.shields.io/badge/Launch-Free_CCNA_Labs-14B8A6?style=for-the-badge" alt="Launch Free CCNA Labs" /></a>
+        <a href="https://packetspan.com/tools"><img src="https://img.shields.io/badge/Free_Tools-Subnet_%26_CLI-0EA5E9?style=for-the-badge" alt="Free Networking Tools" /></a>
+        <a href="https://www.youtube.com/@PacketSpan"><img src="https://img.shields.io/badge/YouTube-@PacketSpan-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube @PacketSpan" /></a>
+        <a href="https://www.reddit.com/r/packetspan/"><img src="https://img.shields.io/badge/Reddit-r%2Fpacketspan-FF4500?style=for-the-badge&amp;logo=reddit&amp;logoColor=white" alt="Reddit r/packetspan" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-**[PacketSpan](https://packetspan.com)** is a browser-based networking certification and hands-on Cisco-style CLI simulator platform—no Packet Tracer, VMs, or downloads required (works on Mac, Chromebook, and locked-down laptops). The entire **CCNA 200-301** track is **100% free forever**, alongside **CompTIA Network+ (N10-009)**.
+<p align="center">
+  <a href="https://packetspan.com">
+    <img src="https://packetspan.com/brand/og-card-v2.jpg" alt="PacketSpan Browser Cisco CLI Simulator" width="100%" />
+  </a>
+</p>
 
-- **Browser Cisco CLI Simulator & 47 Interactive Labs** ([packetspan.com/labs](https://packetspan.com/labs)) — auto-graded config & broken-network troubleshooting tickets (VLANs/ROAS, STP, OSPF, ACLs, NAT/PAT, IPv6)
-- **Packet X-Ray & Freeform Topology Sandbox** ([packetspan.com/sandbox](https://packetspan.com/sandbox)) — inspect frames/packets hop-by-hop and share custom topologies via URL
-- **42 CCNA Lessons & Practice Exams** ([packetspan.com/learn](https://packetspan.com/learn), [packetspan.com/exams](https://packetspan.com/exams)) — original network-engineer-validated curriculum and 300+ original CCNA questions
-- **Free Networking Tools Hub** ([packetspan.com/tools](https://packetspan.com/tools)) — Visual [Subnet & VLSM Calculator](https://packetspan.com/tools/subnet-calculator), timed [Subnetting Gym](https://packetspan.com/practice/subnetting), and searchable [Cisco CLI Cheat Sheet](https://packetspan.com/cisco-cli-cheat-sheet)
-- **Troubleshooting Guides & Updates** ([packetspan.com/blog](https://packetspan.com/blog)) — deep dives linked directly to live browser labs
+| | |
+| :--- | :--- |
+| **🖥️ Interactive CLI Labs**<br>47 auto-graded labs &amp; tickets · [Open Labs →](https://packetspan.com/labs) | **🔍 Packet X-Ray &amp; Sandbox**<br>Frame tracing &amp; shareable topologies · [Open Sandbox →](https://packetspan.com/sandbox) |
+| **🛠️ Free Networking Tools**<br>[Subnet &amp; VLSM Calc](https://packetspan.com/tools/subnet-calculator) · [Subnet Gym](https://packetspan.com/practice/subnetting) · [CLI Cheat Sheet](https://packetspan.com/cisco-cli-cheat-sheet) | **📚 Curriculum &amp; Guides**<br>42 lessons · 300+ exam Qs · [Courses](https://packetspan.com/learn) · [Blog Guides](https://packetspan.com/blog) |
 
 ## 🔧 What I Build
 
