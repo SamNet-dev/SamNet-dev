@@ -4,12 +4,6 @@
 
 Internet censorship in Iran / Russia and China are among the most aggressive in the world. I build open-source tools that help millions of Iranians stay connected — bypassing deep packet inspection, protocol filtering, and network shutdowns. Every tool I create is free, open-source, and designed to be deployed by anyone, anywhere.
 
-## 📡 Telegram Community
-
-I run a Telegram channel with **13K+ subscribers** and an active group with **2K+ members** discussing connectivity solutions, guides, and updates:
-
-[![Telegram Channel](https://img.shields.io/badge/Channel-13K+_Subscribers-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SamnetInternet) [![Telegram Group](https://img.shields.io/badge/Group-2K+_Active_Members-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SamnetInternet)
-
 ## 🚀 Featured Platform: PacketSpan
 
 <table>
@@ -76,6 +70,15 @@ I run a Telegram channel with **13K+ subscribers** and an active group with **2K
 - [Cloudflare Setup Guide](https://www.samnet.dev/learn/networking/cloudflare-setup/)
 - [Docker Cheat Sheet](https://www.samnet.dev/learn/cheatsheets/docker-cheat-sheet/)
 - [Nginx Cheat Sheet](https://www.samnet.dev/learn/cheatsheets/nginx-cheat-sheet/)
+
+
+## 📡 Telegram Community
+
+I run a Telegram channel with **13K+ subscribers** and an active group with **2K+ members** discussing connectivity solutions, guides, and updates:
+
+[![Telegram Channel](https://img.shields.io/badge/Channel-13K+_Subscribers-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SamnetInternet) [![Telegram Group](https://img.shields.io/badge/Group-2K+_Active_Members-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SamnetInternet)
+
+
 
 ## 💜 Support My Work
 
