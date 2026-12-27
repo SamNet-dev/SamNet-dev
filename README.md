@@ -1,8 +1,6 @@
 # Hey, I'm Saman 👋
 
-**Open-source developer building networking, privacy, and anti-censorship tools — helping people around the globe access the free internet.**
-
-Internet censorship in Iran / Russia and China are among the most aggressive in the world. I build open-source tools that help millions of Iranians stay connected — bypassing deep packet inspection, protocol filtering, and network shutdowns. Every tool I create is free, open-source, and designed to be deployed by anyone, anywhere.
+I build free, open-source networking and privacy tools. Many of them help people in Iran, Russia and China get past internet censorship.
 
 ## 🚀 Featured Platform: PacketSpan
 
@@ -54,23 +52,11 @@ Internet censorship in Iran / Russia and China are among the most aggressive in 
 ## 🌐 Links
 
 - 🔗 Website: [samnet.dev](https://www.samnet.dev)
-- 📚 Guides: [Tech Tutorials & Cheat Sheets](https://www.samnet.dev/learn/)
 - 🛠️ Tools: [70+ Free Online Tools](https://www.samnet.dev/tools/)
 - 🧪 Speed Test: [samnet.dev/speedtest](https://www.samnet.dev/speedtest/)
 - 🧪 PacketSpan Labs: [packetspan.com](https://packetspan.com) (Free Browser CCNA Simulator & Tools)
 - 📺 YouTube: [@PacketSpan](https://www.youtube.com/@PacketSpan) (Visual Networking Deep Dives & Shorts)
 - 💬 Reddit: [r/packetspan](https://www.reddit.com/r/packetspan/)
-
-### 📖 Popular Guides
-- [MTProto Proxy Setup (MTProxyMax)](https://www.samnet.dev/learn/networking/mtproto-proxy-telegram/)
-- [3X-UI Panel Setup — Every Protocol](https://www.samnet.dev/learn/networking/xui-setup/)
-- [WireGuard VPN Setup Guide](https://www.samnet.dev/learn/cheatsheets/wireguard-setup/)
-- [Xray Routing — Block Countries & Ports](https://www.samnet.dev/learn/networking/xray-routing/)
-- [SOCKS5 Proxy Setup](https://www.samnet.dev/learn/networking/socks5-proxy-setup/)
-- [Cloudflare Setup Guide](https://www.samnet.dev/learn/networking/cloudflare-setup/)
-- [Docker Cheat Sheet](https://www.samnet.dev/learn/cheatsheets/docker-cheat-sheet/)
-- [Nginx Cheat Sheet](https://www.samnet.dev/learn/cheatsheets/nginx-cheat-sheet/)
-
 
 ## 📡 Telegram Community
 
