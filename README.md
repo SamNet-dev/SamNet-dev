@@ -1,4 +1,4 @@
-# Hey, I'm Saman 👋
+# Hey, I'm Sam 👋
 
 I build free, open-source networking and privacy tools. Many of them help people in Iran, Russia and China get past internet censorship.
 
