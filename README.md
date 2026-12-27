@@ -26,28 +26,29 @@ I build free, open-source networking and privacy tools. Many of them help people
 
 <p align="center">
   <a href="https://packetspan.com">
-    <img src="https://packetspan.com/brand/og-card-v2.jpg" alt="PacketSpan Browser Cisco CLI Simulator" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SamNet-dev/SamNet-dev/main/assets/packetspan-banner-light.png" />
+      <img src="https://raw.githubusercontent.com/SamNet-dev/SamNet-dev/main/assets/packetspan-banner-dark.png" alt="PacketSpan: a network in the Sandbox and a ping in its console" width="100%" />
+    </picture>
   </a>
 </p>
 
 | | |
 | :--- | :--- |
-| **🖥️ Interactive CLI Labs**<br>47 auto-graded labs &amp; tickets · [Open Labs →](https://packetspan.com/labs) | **🔍 Packet X-Ray &amp; Sandbox**<br>Frame tracing &amp; shareable topologies · [Open Sandbox →](https://packetspan.com/sandbox) |
-| **🛠️ Free Networking Tools**<br>[Subnet &amp; VLSM Calc](https://packetspan.com/tools/subnet-calculator) · [Subnet Gym](https://packetspan.com/practice/subnetting) · [CLI Cheat Sheet](https://packetspan.com/cisco-cli-cheat-sheet) | **📚 Curriculum &amp; Guides**<br>42 lessons · 300+ exam Qs · [Courses](https://packetspan.com/learn) · [Blog Guides](https://packetspan.com/blog) |
+| **🖥️ Interactive CLI Labs**<br>58 free CCNA labs, graded for you · [Open Labs →](https://packetspan.com/labs) | **🔍 Packet X-Ray &amp; Sandbox**<br>Frame tracing &amp; shareable topologies · [Open Sandbox →](https://packetspan.com/sandbox) |
+| **🛠️ Free Networking Tools**<br>[Subnet &amp; VLSM Calc](https://packetspan.com/tools/subnet-calculator) · [Subnet Gym](https://packetspan.com/practice/subnetting) · [CLI Cheat Sheet](https://packetspan.com/cisco-cli-cheat-sheet) | **📚 Curriculum &amp; Guides**<br>49 free CCNA lessons · 550+ exam questions · [Courses](https://packetspan.com/learn) · [Blog Guides](https://packetspan.com/blog) |
 
 ## 🔧 What I Build
 
-- **[paqctl](https://github.com/SamNet-dev/paqctl)** — Unified proxy manager for bypassing firewalls — supports Paqet (KCP/raw socket) and GFW-Knocker (TCP/QUIC) with dual-backend operation
-- **[conduit-manager](https://github.com/SamNet-dev/conduit-manager)** — Powerful one-click management tool for Psiphon Conduit nodes with deployment automation and real-time monitoring
-- **[MTProxyMax](https://github.com/SamNet-dev/MTProxyMax)** — The ultimate Telegram proxy manager built on Rust with multi-secret support, Telegram bot, monitoring, and auto-recovery
-- **[dnstm-setup](https://github.com/SamNet-dev/dnstm-setup)** — Interactive setup wizard for dnstm — automated DNS-based network configuration
-- **[cfray](https://github.com/SamNet-dev/cfray)** — Cloudflare config scanner and clean IP finder — test VLESS/VMess configs for latency and speed, scan all ~1.5M Cloudflare IPs
-- **[torware](https://github.com/SamNet-dev/torware)** — One-click Tor Bridge/Relay node setup with live TUI dashboard, Snowflake proxy, and Telegram notifications
-- **[findns](https://github.com/SamNet-dev/findns)** — Fast DNS tunnel resolver scanner — find working resolvers for dnstt, DoH, and other DNS tunnel tools
-- **[wg-orchestrator](https://github.com/SamNet-dev/wg-orchestrator)** — Complete WireGuard VPN management with zero-touch deployment, beautiful TUI and Web UI
-- **[tunnelforge](https://github.com/SamNet-dev/tunnelforge)** — The ultimate single-file SSH tunnel manager with full TUI, live dashboard, TLS obfuscation, Telegram bot, and kill switch
-
-> ...and many more in the works — always developing new tools to fight censorship and keep people connected. Stay tuned!
+- **[paqctl](https://github.com/SamNet-dev/paqctl)**: Gets past firewalls with Paqet and GFW-Knocker, also both at once
+- **[conduit-manager](https://github.com/SamNet-dev/conduit-manager)**: Set up and watch Psiphon Conduit nodes
+- **[MTProxyMax](https://github.com/SamNet-dev/MTProxyMax)**: Telegram proxy manager with many secrets, a bot and auto-recovery
+- **[dnstm-setup](https://github.com/SamNet-dev/dnstm-setup)**: Setup wizard for dnstm DNS tunnels
+- **[cfray](https://github.com/SamNet-dev/cfray)**: Finds clean Cloudflare IPs and tests VLESS/VMess configs
+- **[torware](https://github.com/SamNet-dev/torware)**: Tor bridge, relay and Snowflake setup with a live dashboard
+- **[findns](https://github.com/SamNet-dev/findns)**: Finds DNS resolvers that work for dnstt, DoH and other DNS tunnels
+- **[wg-orchestrator](https://github.com/SamNet-dev/wg-orchestrator)**: WireGuard VPN manager for the terminal and the browser
+- **[tunnelforge](https://github.com/SamNet-dev/tunnelforge)**: SSH tunnel manager in one file, with TLS obfuscation and a kill switch
 
 ## 🌐 Links
 
